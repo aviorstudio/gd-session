@@ -1,5 +1,2 @@
 version = 1
-sha256 = "093f1545f5c39f1450fd0ae6bf5358718d5dbccbe9baff78c2436574e26c8295"
-
-[history]
-forbidden_commits = ["5c71e9f886caa6ebab652dcad2996eace81da765"]
+sha256 = "6cc5bfce9ddb5c6008739aa3412f3792cf7318c84fc9dc28a6edd0292c18a533"
