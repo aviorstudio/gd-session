@@ -1,4 +1,4 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 91df5404e38dd4205d20c8bd5e21c704094cbfc869c5c82e58e7ee3667a5d758 -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 120f49c2b4caf1ef61cdfa888372b15ab355dc80ee66a594bea90c10b4e7e04b -->
 
 # gd-session
 
@@ -95,7 +95,7 @@ See `LICENSE`.
 
 ## Contributor checks
 
-Install [mise](https://mise.jdx.dev/), then prepare the pinned cookbook and SDKs:
+Install [mise](https://mise.jdx.dev/), then prepare the locked SDKs and run the project tasks.
 
 ```sh
 mise run setup
@@ -103,7 +103,7 @@ mise run build
 mise run test
 ```
 
-`mise run help` lists the available commands. `mise.toml` pins SDK versions; `cookbook.toml` declares package inputs and native tests. Shared recipes come from the exact `nicodes/cookbook` revision in the generated `mise.toml` task block. Engine and template downloads are checksum verified.
+`mise run help` lists the available commands. `mise.toml` pins SDK versions and declares the native test commands. Akros verifies the engine and template checksums and packages the reviewed file list in `package.files`.
 
 `mise run build` packages the addon, validates its closed file manifest and checksums, and prepares any declared native export fixtures. `mise run test` runs all declared source, security and behavioral groups against the current source and prebuilt package. Individual groups are available as `mise run test:lint`, `mise run test:unit`, `mise run test:security`, and the integration or browser groups listed by `mise run help`. Tests do not prepare dependencies or rebuild the addon. Build and test receipts stay in `.artifacts/verification`.
 
